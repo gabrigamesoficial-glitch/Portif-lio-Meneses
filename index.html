@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>João Pedro · Meneses.DEV</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Meneses<span>.</span>DEV</div>
+  <ul class="nav-links">
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projetos</a></li>
+    <li><a href="#contact">Contato</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Frontend Developer · Disponível para projetos</div>
+    <h1>João</h1>
+    <div class="hero-last">Pedro.</div>
+    <div class="hero-role">// Front-end Developer Júnior</div>
+    <p class="hero-desc">Transformo ideias em interfaces digitais memoráveis. Apaixonado por código limpo, design moderno e experiências que fazem a diferença.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">Ver projetos</a>
+      <a href="#contact" class="btn-secondary">Entrar em contato</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hex-ring">
+      <div class="hex-dot"></div>
+      <div class="hex-center">HTML<br>CSS<br>JS<br>Python</div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-header">
+    <h2 class="section-title"><span>Skills</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <span class="skill-icon">🟧</span>
+      <div class="skill-name">HTML5</div>
+      <div class="skill-bar"><div class="skill-fill" style="width:42%"></div></div>
+      <div class="skill-level">Básico</div>
+    </div>
+    <div class="skill-card">
+      <span class="skill-icon">🟦</span>
+      <div class="skill-name">CSS3</div>
+      <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
+      <div class="skill-level">Intermediário</div>
+    </div>
+    <div class="skill-card">
+      <span class="skill-icon">🟨</span>
+      <div class="skill-name">JavaScript</div>
+      <div class="skill-bar"><div class="skill-fill" style="width:42%"></div></div>
+      <div class="skill-level">Básico</div>
+    </div>
+    <div class="skill-card">
+      <span class="skill-icon">🐙</span>
+      <div class="skill-name">Git & GitHub</div>
+      <div class="skill-bar"><div class="skill-fill" style="width:20%"></div></div>
+      <div class="skill-level">Iniciante</div>
+    </div>
+    <div class="skill-card">
+      <span class="skill-icon">🐍</span>
+      <div class="skill-name">Python</div>
+      <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
+      <div class="skill-level">Intermediário</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" style="background: var(--bg);">
+  <div class="section-header">
+    <h2 class="section-title"><span>Projetos</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="projects-grid">
+
+    <!-- LeadFlow -->
+    <div class="project-card">
+      <div class="project-thumb" style="background: linear-gradient(135deg,#001a2e,#003050);">
+        <div class="thumb-grid"></div>
+        <span class="thumb-badge tb-cyan" style="top:12px;left:12px;right:auto;">CRM</span>
+        <a href="https://lead-connect-grow.base44.app" target="_blank" class="thumb-link">↗ VER SITE</a>
+      </div>
+      <div class="project-body">
+        <div class="project-title">LeadFlow · CRM</div>
+        <p class="project-desc">CRM simples e eficiente para empresas e autônomos gerenciarem seus leads. Acompanhe contatos, funil de vendas e oportunidades em um só lugar.</p>
+        <div class="project-tags">
+          <span class="tag">CRM</span>
+          <span class="tag">Gestão de Leads</span>
+          <span class="tag">Dashboard</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Calculadora -->
+    <div class="project-card">
+      <div class="project-thumb" style="background: linear-gradient(135deg,#05050d,#0e0e1a);">
+        <div class="thumb-grid"></div>
+        <div class="calc-preview">
+          <div class="calc-preview-display">
+            <div class="calc-preview-expr">2 + 2</div>
+            <div class="calc-preview-result">= 4</div>
+          </div>
+          <div class="calc-preview-buttons">
+            <div class="cpb cpb-clear">CLR</div>
+            <div class="cpb cpb-back">⌫</div>
+            <div class="cpb cpb-op">÷</div>
+            <div class="cpb cpb-num">7</div>
+            <div class="cpb cpb-num">8</div>
+            <div class="cpb cpb-num">9</div>
+            <div class="cpb cpb-op">×</div>
+            <div class="cpb cpb-eq">=</div>
+            <div class="cpb cpb-num">.</div>
+            <div class="cpb cpb-op">+</div>
+          </div>
+        </div>
+        <button onclick="openCalc()" class="thumb-link" style="border:none;">▶ ABRIR</button>
+      </div>
+      <div class="project-body">
+        <div class="project-title">Calculadora</div>
+        <p class="project-desc">Calculadora futurista com tema neon, suporte a teclado e operações em tempo real. Construída com HTML, CSS e JavaScript puro.</p>
+        <div class="project-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header">
+    <h2 class="section-title"><span>Contato</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="contact-inner">
+    <p class="contact-desc">Estou aberto a oportunidades, freelas e colaborações. Se você tem um projeto interessante, me manda uma mensagem!</p>
+    <div class="social-links">
+      <a href="https://instagram.com/peres_menese" target="_blank" class="social-link sl-ig">
+        <div class="social-icon">📸</div>
+        <div class="social-info">
+          <div class="social-platform">Instagram</div>
+          <div class="social-handle">@peres_meneses</div>
+        </div>
+        <div class="social-arrow">→</div>
+      </a>
+      <a href="https://wa.me/5519998900045" target="_blank" class="social-link sl-wa">
+        <div class="social-icon">💬</div>
+        <div class="social-info">
+          <div class="social-platform">WhatsApp</div>
+          <div class="social-handle">(19) 99890-0045</div>
+        </div>
+        <div class="social-arrow">→</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-copy">© 2025 João Pedro · Todos os direitos reservados</div>
+  <div class="footer-logo">Meneses.DEV</div>
+</footer>
+
+<!-- MODAL CALCULADORA -->
+<div class="calc-modal" id="calcModal" onclick="closeCalcOnBg(event)">
+  <div class="calc-modal-inner">
+    <button class="calc-modal-close" onclick="closeCalc()">✕</button>
+    <div class="calculator" id="calc">
+      <div class="calc-header-modal"><h2>Calculadora</h2></div>
+      <div class="display">
+        <div class="expression" id="expression"></div>
+        <div class="result" id="result">0</div>
+      </div>
+      <div class="buttons">
+        <button class="btn-clear span2" onclick="clearAll()">CLR</button>
+        <button class="btn-back"        onclick="backspace()">&#9003;</button>
+        <button class="btn-op"          onclick="appendChar('/')">&#247;</button>
+        <button class="btn-num" onclick="appendChar('7')">7</button>
+        <button class="btn-num" onclick="appendChar('8')">8</button>
+        <button class="btn-num" onclick="appendChar('9')">9</button>
+        <button class="btn-op"  onclick="appendChar('*')">&#215;</button>
+        <button class="btn-num" onclick="appendChar('4')">4</button>
+        <button class="btn-num" onclick="appendChar('5')">5</button>
+        <button class="btn-num" onclick="appendChar('6')">6</button>
+        <button class="btn-op"  onclick="appendChar('-')">&#8722;</button>
+        <button class="btn-num" onclick="appendChar('1')">1</button>
+        <button class="btn-num" onclick="appendChar('2')">2</button>
+        <button class="btn-num" onclick="appendChar('3')">3</button>
+        <button class="btn-op"  onclick="appendChar('+')">+</button>
+        <button class="btn-num span2" onclick="appendChar('0')">0</button>
+        <button class="btn-num"       onclick="appendChar('.')">.</button>
+        <button class="btn-eq"        onclick="calculate()">=</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
